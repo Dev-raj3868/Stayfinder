@@ -1,13 +1,49 @@
-**URL**: https://stayfinder016.netlify.app/
+# Stayfinder — Accommodation Discovery UI
 
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+A stay/accommodation discovery interface built with React and TypeScript. The component structure includes property cards, search and login modals, animated visual elements and contact/support options.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## Features / current contents
 
-# Step 3: Install the necessary dependencies.
-npm i
+Property cards and discovery layout; search modal; login modal; contact form and contact information; support options; animated background and card effects. Booking, inventory and payment operations require a connected backend and are not implied by the frontend alone.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+## Technology stack
+
+React, TypeScript, Vite, Tailwind CSS, Radix UI.
+
+## Getting started
+
+### Prerequisites
+
+- Node.js (use the version compatible with the dependencies in the project manifest)
+- npm
+- Git
+
+### Install dependencies
+
+```bash
+git clone https://github.com/Dev-raj3868/Stayfinder.git
+cd Stayfinder
+npm install
+```
+
+### Start the application
+
+```bash
 npm run dev
+```
+
+For mobile projects, follow the Expo CLI prompts to open the app on a simulator or supported device. Consult [package.json](./package.json) and the app configuration for exact scripts and platform settings.
+
+## Configuration and security
+
+- Store required API keys and service credentials in local environment configuration or a secure deployment secret store.
+- Do not hard-code production secrets in the app bundle.
+- Do not interpret UI demonstrations or bundled logos as evidence of a live payment, banking or booking integration.
+
+## License
+
+All rights are reserved. See [LICENSE](./LICENSE) for viewing and evaluation restrictions.
+
+## Author
+
+**Dev Raj** · [GitHub](https://github.com/Dev-raj3868)
